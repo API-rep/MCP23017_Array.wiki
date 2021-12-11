@@ -11,14 +11,14 @@ After that, an instance of the MCP23017_Array class should be done to initialize
 
 `MCP23017_Array My_Array(chipInArray);`
 
-On the setup() section of your code, place the begin() fuction to start the array. Special optional I2C parameters can be parsed her.
+On the setup() section of your code, place the begin() fuction to start the array. Special optional I2C parameters can be parsed here.
 
 `My_Array.begin();`
 
 ## Ports Manipulation
 Each port of the array is independent and can be configured like a classic Arduino pin via pinMode(pin, MODE) function. For convenience, pinsMode(MODE) and pinsMode(bitset[], MODE) funtions are also available to setup all or a set of pins at the same time. 
 
-// On the same way, an output pin can be write and read with digitalWrite(pin, VALUE) and digitalRead(pin) funtion. To write 
+Reading and writing a pin can be do with digitalRead(pin) and digitalWrite(pin, VALUE) funtions. In the same way, all pins can be write with digitalWrite(VALUE) or writeArray(value[]) for a set of pins. A read of the whole array is done with the function readArray(value[]).
 
 
 //  Interrupts features of the MCP23017 are also accesible through this library.
