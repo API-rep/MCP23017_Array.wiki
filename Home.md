@@ -15,7 +15,7 @@ On the setup() section of your code, place the begin() fuction to start the arra
 
 `My_Array.begin();`
 
-## MCP23017 Array Ports Manipulation :
+## Ports Manipulation :
 // Each of this ports are independents and can be manipulated like a classic Arduino pin. Interrupts features of the MCP23017 are also accesible through this library. For convenience, a batch processing mode is either available to configure all or a set of pins at the same time.
 
 // This library is designed to work with all Arduino I2C (wire lib) capable devices. 
