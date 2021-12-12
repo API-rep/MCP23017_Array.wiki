@@ -1,4 +1,5 @@
-### Functions reference
+## Functions reference
+### Array Setup
 * [MCP23017_Array](http://link.com)
 * [begin()](http://link.com)
 
