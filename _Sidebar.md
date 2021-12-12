@@ -1,7 +1,7 @@
 ## Functions reference
 ### Array Setup
 * [MCP23017_Array](https://github.com/API-rep/MCP23017_Array/wiki/MCP23017_Array_Constructor)
-* [begin()](http://link.com)
+* [begin()](https://github.com/API-rep/MCP23017_Array/wiki/begin)
 
 ### Ports Setup
 * [pinMode(pin, MODE)](http://link.com)
