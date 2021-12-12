@@ -1,6 +1,6 @@
 ## Functions reference
 ### Array Setup
-* [MCP23017_Array](http://link.com)
+* [MCP23017_Array](https://github.com/API-rep/MCP23017_Array/wiki/MCP23017_Array_Constructor)
 * [begin()](http://link.com)
 
 ### Ports Setup
