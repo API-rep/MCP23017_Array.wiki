@@ -20,8 +20,16 @@ Each port of the array is independent and can be configured like a classic Ardui
 
 Reading and writing a pin can be do with `digitalRead(pin)` and `digitalWrite(pin, VALUE)` funtions. In the same way, all pins can be write with `digitalWrite(VALUE)` or `writeArray(value[])` for a set of pins. A read of the whole array is done with the function `readArray(value[])`.
 
-
 ## Interrupts Management
 Interrupts features of the MCP23017 are also accesible through the library. For that, INTA and/or INTB outputs of each chips had to be connected on an active low open-drain bus. This one is usually connect to an input (pullup) pin of the contoller and watched by its own interrupt.
 
 Like fort ports manipulation, interrupts management include a set of functions to enable or disable interrupt for one, few or all pins of the array. Once triggered, interrupt can be cleared or readed to get the pin who occure the event.
+
+## Hardware Setup
+MCP23017 is available in a commom DIP format or on breakout boards for SMD IC. Ensure that your own device have A0-A1-A2 port exposed to properly configure I2C address of each chips.
+
+## Credits
+A special thanks to:
+
+* Douglas Gilliland and its LandBoards_Digio128V2 library who provide the base of my code.
+* Limor Fried and Ladyada Adafruit_MCP23017 library for the interrupt management and much more.
