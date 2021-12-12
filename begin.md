@@ -7,7 +7,7 @@ Initialize the array and configure all chips of the array with defaults settings
 `begin(*theWire)`
 
 ## Parameters
-`theWire`: custom wire instance to use for I2C communication
+`*theWire`: custom Wire instance to use for I2C communication
 
 ## Returns
 Nothing
