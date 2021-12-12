@@ -16,9 +16,12 @@ On the setup() section of your code, place the begin() fuction to start the arra
 `My_Array.begin();`
 
 ## Ports Manipulation
-Each port of the array is independent and can be configured like a classic Arduino pin via pinMode(pin, MODE) function. For convenience, pinsMode(MODE) and pinsMode(bitset[], MODE) funtions are also available to setup all or a set of pins at the same time. 
+Each port of the array is independent and can be configured like a classic Arduino pin via ``pinMode(pin, MODE)`` function. For convenience, `pinsMode(MODE)` and `pinsMode(bitset[], MODE)` funtions are also available to setup all or a set of pins at the same time. 
 
-Reading and writing a pin can be do with digitalRead(pin) and digitalWrite(pin, VALUE) funtions. In the same way, all pins can be write with digitalWrite(VALUE) or writeArray(value[]) for a set of pins. A read of the whole array is done with the function readArray(value[]).
+Reading and writing a pin can be do with `digitalRead(pin)` and `digitalWrite(pin, VALUE)` funtions. In the same way, all pins can be write with `digitalWrite(VALUE)` or `writeArray(value[])` for a set of pins. A read of the whole array is done with the function `readArray(value[])`.
 
 
-//  Interrupts features of the MCP23017 are also accesible through this library.
+## Interrupts Management
+Interrupts features of the MCP23017 are also accesible through the library. For that, INTA and/or INTB outputs of each chips had to be connected on an active low open-drain bus. This one is usually connect to an input (pullup) pin of the contoller and watched by its own interrupt.
+
+Like fort ports manipulation, interrupts management include a set of functions to enable or disable interrupt for one, few or all pins of the array. Once triggered, interrupt can be cleared or readed to get the pin who occure the event.
