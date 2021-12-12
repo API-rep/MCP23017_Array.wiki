@@ -26,7 +26,7 @@ Interrupts features of the MCP23017 are also accesible through the library. For 
 Like fort ports manipulation, interrupts management include a set of functions to enable or disable interrupt for one, few or all pins of the array. Once triggered, interrupt can be cleared or readed to get the pin who occure the event.
 
 ## Hardware Setup
-MCP23017 is available in a commom DIP format or on breakout boards for SMD IC. Ensure that your own/future device have A0-A1-A2 port exposed to properly configure I2C address of each chips.
+MCP23017 is available in a commom DIP format or on breakout boards for SMD IC. Ensure that your own/future device have A0-A1-A2 ports exposed to properly configure I2C address of each chips.
 
 ## Examples
 * Example 1 link
