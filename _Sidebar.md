@@ -4,7 +4,7 @@
 * [begin()](https://github.com/API-rep/MCP23017_Array/wiki/begin)
 
 ### Ports Setup
-* [pinMode(pin, MODE)](http://link.com)
+* [pinMode(pin, MODE)](https://github.com/API-rep/MCP23017_Array/wiki/pinMode)
 * [pinsMode(MODE)](http://link.com)
 * [pinsMode(pins[], MODE)](http://link.com)
 
