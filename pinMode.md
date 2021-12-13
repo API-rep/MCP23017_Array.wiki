@@ -17,8 +17,8 @@ Example with a custom I2C bus setting
 ```
 #include <MCP23017_Array.h>
 
-const int chipInArray = 4;              // number of MCP23017 chips in the array
-MCP23017_Array My_Array(chipInArray);   // create the Array
+const int chipInArray = 4;             // number of MCP23017 chips in the array
+MCP23017_Array My_Array(chipInArray);  // create the Array
 
 void setup() {
   Wire.begin();                        // start second I2C bus (Arduino DUE i.e.)
