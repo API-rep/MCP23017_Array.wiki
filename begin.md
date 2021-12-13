@@ -13,8 +13,21 @@ Initialize the array and configure all chips of the array with defaults settings
 Nothing
 
 ## Example
-Example with non standard i2c config and speed settings
+Example with a custom I2C bus setting
+```
+#include <MCP23017_Array.h>
 
+const int chipInArray = 4;              // number of MCP23017 chips in the array
+MCP23017_Array My_Array(chipInArray);   // create the Array
+
+void setup() {
+  Wire1.begin();                        // start second I2C bus (Arduino DUE i.e.)
+  My_Array.begin(Wire1);                // initialize the array with custom wire bus
+}
+
+void loop() {
+    // do some stuff
+}
+```
 ## See also
-EXAMPLE An link to basic example with begin() usage
-
+[Arduino Wire reference](https://www.arduino.cc/en/reference/wire) for I2C bus setup
