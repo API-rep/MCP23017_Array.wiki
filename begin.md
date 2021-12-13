@@ -22,7 +22,7 @@ MCP23017_Array My_Array(chipInArray);   // create the Array
 
 void setup() {
   Wire1.begin();                        // start second I2C bus (Arduino DUE i.e.)
-  My_Array.begin(Wire1);                // initialize the array with custom wire bus
+  My_Array.begin(Wire1);                // initialize the array with a custom Wire bus
 }
 
 void loop() {
