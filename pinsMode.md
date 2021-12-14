@@ -15,7 +15,7 @@ Configures all or a set of pins to behave either as an input or an output.
 Nothing
 
 ## Notes and Warnings
-The pins[] data array[] is use to store pin bitmask in "byteBol" mode. This mean that each bit of a 16 bits data block is use to store a boolean value. So, a bit set to TRUE (=1) will modify it's corresponding pin to MODE and a bit set to FALSE (=0) will left pin unchanged. Also, due to bit logic, the rightmost bit of the variable is the lower pin number, the lefmost is the bigger. To avoid hazardious isues, the number of uint16_t variable in pins[] MUST be aqual to number of chip present in the MCP23017 array.
+The pins[] array is use to store list of pins to be modified in "byteBol" mode. This mean that each bit of the 16 bits variable is use to store a boolean value. So, a bit set to TRUE (=1) will modify it's corresponding pin to MODE and a bit set to FALSE (=0) will left pin unchanged. Also, due to bit logic, the rightmost bit of the variable is the lower pin number, the lefmost is the bigger. To avoid hazardious isues, the number of uint16_t variable in pins[] MUST be aqual to number of chip present in the MCP23017 array.
 
 ## Example
 Blink LEDs with pinsMode() and data[] bitset
