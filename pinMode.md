@@ -22,10 +22,10 @@ MCP23017_Array My_Array(chipInArray);  // create the Array
 
 void setup() {
   Wire.begin();                        // start I2C bus
-  My_Array.begin(Wire);                // initialize the array
+  My_Array.begin();                    // initialize the array
 
-  My_Array.pinsMode(pin, INPUT);       // set all pin of the array as input
-  My_Array.digitalWrite(HIGH);         // (pre)set outputs HIGH
+  My_Array.pinsMode(INPUT);            // set all pin of the array as input
+  My_Array.digitalWrite(HIGH);         // (pre)set all pins HIGH
 }
 
 void loop() {
