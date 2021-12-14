@@ -4,10 +4,10 @@ Configures all or a set of pins to behave either as an input or an output.
 ## Syntax
 `pinsMode(MODE)` Setup all pins of the array into `MODE` 
 
-`pinsMode(pin[], MODE)` Setup a set of pin into `MODE`
+`pinsMode(pins[], MODE)` Setup a set of pin into `MODE`
 
 ## Parameters
-`pin[]`: the data array[] use to store pins numbers to set the mode of. Allowed data types: `uint16_t`
+`pins[]`: the data array[] use to store pins numbers to set the mode of. Allowed data types: `uint16_t`
 
 `MODE`: the mode to set the pins. Allowed value: `INPUT`, `OUTPUT`, or `INPUT_PULLUP`.
 
@@ -15,10 +15,10 @@ Configures all or a set of pins to behave either as an input or an output.
 Nothing
 
 ## Notes and Warnings
-The data array[] use to store pin bitset is in "byteBol" mode. 
+The pins[] data array[] is use to store pin bitmask in "byteBol" mode. This mean that each bit of a 16 bits data block is use to store a boolean value. So, a bit set to TRUE (=1) will modify it's corresponding pin to MODE and a bit set to FALSE (=0) will left pin unchanged. Also, due to bit logic, the rightmost bit of the variable is the lower pin number, the lefmost is the bigger. To avoid hazardious isues, the number of uint16_t variable in pins[] MUST be aqual to number of chip present in the MCP23017 array.
 
 ## Example
-Example with a custom I2C bus setting
+Blink LEDs with pinsMode() and data[] bitset
 ```
 #include <MCP23017_Array.h>
 
@@ -26,18 +26,14 @@ const int chipInArray = 4;             // number of MCP23017 chips in the array
 MCP23017_Array My_Array(chipInArray);  // create the Array
 
 void setup() {
-  Wire.begin();                        // start second I2C bus (Arduino DUE i.e.)
-  My_Array.begin(Wire);                // initialize the array with a custom Wire bus
+  Wire.begin();                        // start I2C bus
+  My_Array.begin(Wire);                // initialize the array
 
-    // set all pin of the array as input
-  for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
-  {
-    My_Array.pinMode(pin, INPUT);
-  }
+  ...  // set all pin of the array as input
 }
 
 void loop() {
-    // do some stuff
+  ...  // blink
 }
 ```
 ## See also
