@@ -14,6 +14,9 @@ Configures all or a set of pins to behave either as an input or an output.
 ## Returns
 Nothing
 
+## Notes and Warnings
+The data array[] use to store pin bitset is in "byteBol" mode. 
+
 ## Example
 Example with a custom I2C bus setting
 ```
