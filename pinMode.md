@@ -13,7 +13,7 @@ Configures the specified pin to behave either as an input or an output.
 Nothing
 
 ## Example
-Example with a custom I2C bus setting
+Blink LEDs tied to port with pinMode()
 ```
 #include <MCP23017_Array.h>
 
@@ -21,18 +21,22 @@ const int chipInArray = 4;             // number of MCP23017 chips in the array
 MCP23017_Array My_Array(chipInArray);  // create the Array
 
 void setup() {
-  Wire.begin();                        // start second I2C bus (Arduino DUE i.e.)
-  My_Array.begin(Wire);                // initialize the array with a custom Wire bus
+  Wire.begin();                        // start I2C bus
+  My_Array.begin(Wire);                // initialize the array
 
-    // set all pin of the array as input
-  for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
-  {
-    My_Array.pinMode(pin, INPUT);
-  }
+  My_Array.pinsMode(pin, INPUT);       // set all pin of the array as input
+  My_Array.digitalWrite(HIGH);         // (pre)set outputs HIGH
 }
 
 void loop() {
-    // do some stuff
+    // blink each LEDs sequencialy
+  for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
+  {
+    My_Array.pinMode(pin, OUTPUT);
+    delay(500);
+    My_Array.pinMode(pin, INPUT);
+    delay(500);
+  }
 }
 ```
 ## See also
