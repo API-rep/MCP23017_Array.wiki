@@ -5,8 +5,8 @@
 
 ### Ports Setup
 * [pinMode(pin, MODE)](https://github.com/API-rep/MCP23017_Array/wiki/pinMode)
-* [pinsMode(MODE)](http://link.com)
-* [pinsMode(pins[], MODE)](http://link.com)
+* [pinsMode(MODE)](https://github.com/API-rep/MCP23017_Array/wiki/pinsMode)
+* [pinsMode(pins[], MODE)](https://github.com/API-rep/MCP23017_Array/wiki/pinsMode)
 
 ### Ports Manipulation
 * [digitalWrite(VALUE)](http://link.com)
