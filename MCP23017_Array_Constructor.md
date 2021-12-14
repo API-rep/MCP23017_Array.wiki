@@ -15,7 +15,7 @@ It is the constructor of the MCP23017_Array class and must be declared for each 
 Nothing
 
 ## Notes and Warnings
-All the I2C address of the chips must be consecutive. These can be set by tying A1-A2-A3 ports to ground or VCC to get an address in the range of 0x20 to 0x27. If another base address is specified, ensure that `chipInArray + arrayAddress` do not exceed 0x27 to keep adressing in range.
+All the I2C address of the chips must be consecutive. These can be set by tying A1-A2-A3 ports to ground or VCC to get an address in the range of 0x20 to 0x27. If another base address is specified, ensure that `chipInArray + arrayAddress` do not exceed 0x28 to keep adressing in range.
 
 ## See also
 EXAMPLE An link to basic example with class instanciztion
