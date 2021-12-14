@@ -15,6 +15,9 @@ Configures all or a set of pins to behave either as an input or an output.
 Nothing
 
 ## Notes and Warnings
+The pin[] array store a set of 16bits variable (one for each MCP23017 chip) use to store the list of pins to be set of. . The first
+
+
 The pins[] array is use to store list of pins to be modified in "byteBol" mode. This mean that each bit of the 16 bits variable is use to store a boolean value. So, a bit set to TRUE (=1) will modify it's corresponding pin to MODE and a bit set to FALSE (=0) will left pin unchanged. Also, due to bit logic, the rightmost bit of the variable is the lower pin number, the lefmost is the bigger. To avoid hazardious isues, the number of uint16_t variable in pins[] MUST be aqual to number of chip present in the MCP23017 array.
 
 ## Example
