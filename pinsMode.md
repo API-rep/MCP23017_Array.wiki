@@ -44,8 +44,8 @@ void loop() {
     // blink LEDs 4 by 4
   for (uint8_t count = 0; count< 4; count++)
   {
-    My_Array.pinsMode(INPUT);            // clear all output pins
-    MCP_Array.pinsMode(dataArray[count], OUTPUT);
+    My_Array.pinsMode(INPUT);                  // clear all output pins
+    My_Array.pinsMode(pinSet[count], OUTPUT);  // set pins OUTPUT from data array[]
     delay(500);
   }
 }
