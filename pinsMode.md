@@ -52,4 +52,4 @@ void loop() {
 }
 ```
 ## See also
-[pinsMode()](https://www.arduino.cc/en/reference/wire) - Set the mode of mutiple pin at the same time
+[Arduino 2D Array[]](https://www.delftstack.com/howto/arduino/arduino-2d-array/) - Multidimentional array explanation
