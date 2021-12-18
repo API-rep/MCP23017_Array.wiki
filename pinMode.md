@@ -39,5 +39,3 @@ void loop() {
   }
 }
 ```
-## See also
-[pinsMode()](https://www.arduino.cc/en/reference/wire) - Set the mode of mutiple pin at the same time
