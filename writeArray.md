@@ -1,4 +1,4 @@
-# digitalWrite()
+# writeArray()
 Write a `HIGH` or a `LOW` value to a set of pin(s).
 
 ## Syntax
@@ -16,7 +16,7 @@ Nothing
 The pins[] 2D array use the same "byteBol" structure than [pinsMode(pin[], MODE)](https://github.com/API-rep/MCP23017_Array/wiki/pinsMode#notes-and-warnings). A TRUE bit will modify it's corresponding pin to VALUE and a FALSE bit will left pin unchanged.
 
 ## Example
-Blink LEDs with pinsMode() and data[] bitset
+Blink LEDs with writeArray() and data[] bitset
 ```
 #include <MCP23017_Array.h>
 
