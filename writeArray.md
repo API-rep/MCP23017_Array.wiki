@@ -2,7 +2,7 @@
 Write a `HIGH` or a `LOW` value to a set of pin(s).
 
 ## Syntax
-`digitalWrite(pins[], VALUE)`:
+`writeArray(pins[], VALUE)`:
 
 ## Parameters
 `pins[]`: the data array[] use to store wich pins to set the `HIGH/LOW` value of. Allowed data types: `uint16_t`
@@ -13,7 +13,7 @@ Write a `HIGH` or a `LOW` value to a set of pin(s).
 Nothing
 
 ## Notes and Warnings
-The pins[] 2D array use the same "byteBol" structure than pinsMode(pin[], MODE). A TRUE bit will modify it's corresponding pin to VALUE and a FALSE bit will left pin unchanged.
+The pins[] 2D array use the same "byteBol" structure than [pinsMode(pin[], MODE)](https://github.com/API-rep/MCP23017_Array/wiki/pinsMode#notes-and-warnings). A TRUE bit will modify it's corresponding pin to VALUE and a FALSE bit will left pin unchanged.
 
 ## Example
 Blink LEDs with pinsMode() and data[] bitset
@@ -34,17 +34,18 @@ MCP23017_Array My_Array(chipInArray);  // create the Array
 
 void setup() {
   Wire.begin();                        // start I2C bus
-  My_Array.begin(Wire);                // initialize the array
-  My_Array.pinsMode(INPUT);            // set all pin of the array as input
-  My_Array.digitalWrite(HIGH);         // (pre)set pins HIGH
+  My_Array.begin();                    // initialize the array
+  My_Array.digitalWrite(LOW);          // (pre)set pins LOW
+  My_Array.pinsMode(OUTPUT);           // set all pin of the array as input
+
 }
 
 void loop() {
     // blink LEDs 4 by 4
   for (uint8_t count = 0; count< 4; count++)
   {
-    My_Array.pinsMode(INPUT);                  // clear all output pins
-    My_Array.pinsMode(pinSet[count], OUTPUT);  // set pins OUTPUT from data array[]
+    My_Array.digitalWrite(LOW);                // clear all output pins
+    My_Array.writeArray(pinSet[count], HIGH);  // set pins HIGH from data array[]
     delay(500);
   }
 }
