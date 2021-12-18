@@ -34,12 +34,11 @@ void loop() {
     Serial.println("Pin "); Serial.println(pin); Serial.println(" is ");
 
      if(value == 1) {
-       Serial.print(HIGH);
+       Serial.println(HIGH);
      }
      else {
-       Serial.print(LOW);
+       Serial.println(LOW);
      }
-    Serial.println(LOW);
     delay(500);
   }
 }
