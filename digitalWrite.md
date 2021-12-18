@@ -14,7 +14,7 @@ Write a `HIGH` or a `LOW` value to a single or all digital pin(s).
 Nothing
 
 ## Example
-Blink LEDs tied to port with pinMode()
+Blink LEDs tied to port with digitalWrite()
 ```
 #include <MCP23017_Array.h>
 
@@ -25,17 +25,18 @@ void setup() {
   Wire.begin();                        // start I2C bus
   My_Array.begin();                    // initialize the array
 
-  My_Array.pinsMode(INPUT);            // set all pin of the array as input
-  My_Array.digitalWrite(HIGH);         // (pre)set all pins HIGH
+  My_Array.digitalWrite(LOW);         // (pre)set all pins LOW
+  My_Array.pinsMode(OUTPUT);          // set all pin of the array as output
+
 }
 
 void loop() {
     // blink each LEDs sequencialy
   for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
   {
-    My_Array.pinMode(pin, OUTPUT);
+    My_Array.digitalWrite(pin, HIGH);
     delay(500);
-    My_Array.pinMode(pin, INPUT);
+    My_Array.digitalWrite(LOW);
     delay(500);
   }
 }
