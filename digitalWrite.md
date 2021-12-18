@@ -3,6 +3,7 @@ Write a `HIGH` or a `LOW` value to a single or all digital pin(s).
 
 ## Syntax
 `digitalWrite(pin, VALUE)`: Write a single pin `HIGH `or `LOW`
+
 `digitalWrite(VALUE)`: Write all pins `HIGH `or `LOW`
 
 ## Parameters
