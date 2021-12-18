@@ -11,7 +11,7 @@ Read the specified pin to get its value.
 `HIGH` or `LOW`
 
 ## Example
-Blink LEDs tied to port with pinMode()
+Read each ports with digitalRead()
 ```
 #include <MCP23017_Array.h>
 
@@ -31,7 +31,6 @@ void loop() {
   for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
   {
     int value = My_Array.digitalRead(pin);
-
     Serial.println("Pin "); Serial.println(pin); Serial.println(" is ");
 
      if(value == 1) {
