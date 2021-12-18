@@ -12,7 +12,7 @@
 * [digitalWrite(VALUE)](https://github.com/API-rep/MCP23017_Array/wiki/digitalWrite)
 * [digitalWrite(pin, VALUE)](https://github.com/API-rep/MCP23017_Array/wiki/digitalWrite)
 * [writeArray(value[])](https://github.com/API-rep/MCP23017_Array/wiki/writeArray)
-* [digitalRead(pin)](http://link.com)
+* [digitalRead(pin)](https://github.com/API-rep/MCP23017_Array/wiki/digitalRead)
 * [readArray(value[])](http://link.com)
 
 ### Interrupts Management
