@@ -9,8 +9,8 @@
 * [pinsMode(pins[], MODE)](https://github.com/API-rep/MCP23017_Array/wiki/pinsMode)
 
 ### Ports Manipulation
-* [digitalWrite(VALUE)](http://link.com)
-* [digitalWrite(pin, VALUE)](http://link.com)
+* [digitalWrite(VALUE)](https://github.com/API-rep/MCP23017_Array/wiki/digitalWrite)
+* [digitalWrite(pin, VALUE)](https://github.com/API-rep/MCP23017_Array/wiki/digitalWrite)
 * [writeArray(value[])](http://link.com)
 * [digitalRead(pin)](http://link.com)
 * [readArray(value[])](http://link.com)
