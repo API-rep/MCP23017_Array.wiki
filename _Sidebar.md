@@ -9,15 +9,15 @@
 * [pinsMode(pins[], MODE)](https://github.com/API-rep/MCP23017_Array/wiki/pinsMode)
 
 ### Ports Manipulation
-* [digitalWrite(VALUE)](https://github.com/API-rep/MCP23017_Array/wiki/digitalWrite)
 * [digitalWrite(pin, VALUE)](https://github.com/API-rep/MCP23017_Array/wiki/digitalWrite)
+* [digitalWrite(VALUE)](https://github.com/API-rep/MCP23017_Array/wiki/digitalWrite)
 * [writeArray(value[])](https://github.com/API-rep/MCP23017_Array/wiki/writeArray)
 * [digitalRead(pin)](https://github.com/API-rep/MCP23017_Array/wiki/digitalRead)
 * [readArray(value[])](https://github.com/API-rep/MCP23017_Array/wiki/readArray)
 
 ### Interrupts Management
-* [enableInterrupts(MODE)](http://link.com)
 * [enableInterrupt(pin, MODE)](http://link.com)
+* [enableInterrupts(MODE)](http://link.com)
 * [enableInterrupts(pins[], MODE)](http://link.com)
 * [disableInterrupts()](http://link.com)
 * [disableInterrupt(pin)](http://link.com)
