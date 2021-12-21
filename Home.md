@@ -7,16 +7,16 @@ Like others Arduino external liraries, the first thing to do is to include libra
 
 `#include <MCP23017_Array.h>`
 
-After that, an instance of the MCP23017_Array class should be done to initialize the array whith its harware configuation. At least the number of chips presents on the array must be specified at this step. Base address is optional. 
+After that, an instance of the MCP23017_Array class should be done to initialize the array with its harware configuation. At least the number of chips presents on the array must be specified at this step. Base address is optional. 
 
 `MCP23017_Array My_Array(chipInArray);`
 
-On the setup() section of your code, place the begin() fuction to start the array. Special optional I2C parameters can be parsed here.
+On the setup() section of your code, place the [begin()](https://github.com/API-rep/MCP23017_Array/wiki/begin) fuction to start the array. Special optional I2C parameters can be parsed here.
 
 `My_Array.begin();`
 
 ## Ports Manipulation
-Each port of the array is independent and can be configured like a classic Arduino pin via ``pinMode(pin, MODE)`` function. For convenience, `pinsMode(MODE)` and `pinsMode(bitset[], MODE)` funtions are also available to setup all or a set of pins at the same time. 
+Each port of the array is independent and can be configured like a classic Arduino pin via `pinMode(pin, MODE)` function. For convenience, `pinsMode(MODE)` and `pinsMode(bitset[], MODE)` funtions are also available to setup all or a set of pins at the same time. 
 
 Reading and writing a pin can be do with `digitalRead(pin)` and `digitalWrite(pin, VALUE)` funtions. In the same way, all pins can be write with `digitalWrite(VALUE)` or `writeArray(value[])` for a set of pins. A read of the whole array is done with the function `readArray(value[])`.
 
@@ -27,10 +27,6 @@ Like fort ports manipulation, interrupts management include a set of functions t
 
 ## Hardware Setup
 MCP23017 is available in a commom DIP format or on breakout boards for SMD IC. Ensure that your own/future device have A0-A1-A2 ports exposed to properly configure I2C address of each chips.
-
-## Examples
-* Example 1 link
-* Example 2 link
 
 ## Credits
 A special thanks to:
