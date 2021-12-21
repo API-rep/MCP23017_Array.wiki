@@ -1,6 +1,6 @@
 # MCP23017 Arduino Library Reference
 
-This Arduino library build an massive digital input/output array from Microchip MCP23017 I/O expander. So, up to 8 chips put on the same I2C bus can be managed as an unique device of maximum 128 I/O. Due to I2C communication, any device compatible whith Arduino Wire library should work whith this code. Lirary files are aivailable on the project repository. Please refere to this guide for installation instruction.
+This Arduino library build an massive digital input/output array from Microchip MCP23017 I/O expander. So, up to 8 chips put on the same I2C bus can be managed as an unique device of maximum 128 I/O. Due to I2C communication, any device compatible whith Arduino Wire library should work whith this code. Lirary files are aivailable on the project repository. Please refere to [this guide](https://www.arduino.cc/en/guide/libraries) for installation instruction.
 
 ## Array Setup
 Like others Arduino external liraries, the first thing to do is to include library header file in top of your Arduino code.
