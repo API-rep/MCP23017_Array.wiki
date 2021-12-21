@@ -23,5 +23,5 @@
 * [disableInterrupt(pin)](http://link.com)
 * [disableInterrupts(pins[])](http://link.com)
 * [restoreInterrupts()](http://link.com)
-* [clearInterrupt()](http://link.com)
-* [readInterrupt()](http://link.com)
+* [clearInterrupt()](https://github.com/API-rep/MCP23017_Array/wiki/clearInterrupt)
+* [readInterrupt()](https://github.com/API-rep/MCP23017_Array/wiki/readInterrupt)
