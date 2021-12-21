@@ -1,5 +1,5 @@
 # MCP23017_Array
-It is the constructor of the MCP23017_Array class and must be declared for each chips array that you need.
+It is the constructor of the MCP23017_Array class and must be declared for each I/O array that you need.
 
 ## Syntax
 `MCP23017_Array(chipInArray)`
