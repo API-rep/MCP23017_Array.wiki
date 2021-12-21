@@ -15,7 +15,7 @@ Configures all or a set of pins to behave either as an input or an output.
 Nothing
 
 ## Notes and Warnings
-The pins[] 2D array store in 16 bits variables (one for each MCP23017 chip) the list of pins to be set of or not. Firsts 16 bits are use for the pins of the first chip, nexts 16 bits for the second chip, etc ... Each bit store a boolean value in a "byteBol" mode. This mean that it can be set to TRUE with a value of 1 or FALSE with a value of 0. A TRUE bit will modify it's corresponding pin to MODE and a FALSE bit will left pin unchanged. Also, due to bit logic, the rightmost bit of a 16 bits block is the lower pin number, the lefmost bit is the bigger.
+The pins[] array store in 16 bits variables (one for each MCP23017 chip) the list of pins to be set of or not. Firsts 16 bits are use for the pins of the first chip, nexts 16 bits for the second chip, etc ... Each bit store a boolean value in a "byteBol" mode. This mean that it can be set to TRUE with a value of 1 or FALSE with a value of 0. A TRUE bit will modify it's corresponding pin to MODE and a FALSE bit will left pin unchanged. Also, due to bit logic, the rightmost bit of a 16 bits block is the lower pin number, the lefmost bit is the bigger.
 
 ## Example
 Blink LEDs with pinsMode() and data[] bitset
