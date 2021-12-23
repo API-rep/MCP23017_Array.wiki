@@ -42,4 +42,4 @@ void loop() {
 }
 ```
 ## See also
-Wikipedia [interrupt explanation](https://en.wikipedia.org/wiki/Interrupt) page
+Wikipedia [interrupt](https://en.wikipedia.org/wiki/Interrupt) explanation page
