@@ -9,7 +9,7 @@ Clear interrupt event occure on interrupt bus.
 Nothing
 
 ## Notes and Warnings
-
+`clearInterrupt()` only reset interrupt bus without any value return. Use readInterrupt to get the
 
 ## Example
 Setup and watch I/O array interrupts bus
@@ -26,7 +26,7 @@ void setup() {
 
   My_Array.begin();                              // initialize the array
   My_Array.pinsMode(INPUT_PULLUP);               // set all pin of the array as input
-  My_Array.enableInterrupts(FALLING)             // enable interrupt for array pin
+  My_Array.enableInterrupts(FALLING)             // enable interrupst for all pins
 
   pinMode(intBusPin, INPUT_PULLUP);              // interrupts bus input
 }
