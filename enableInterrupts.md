@@ -23,28 +23,31 @@ Setup interrupt for pair pins and turn on the LED tied to the next pin when an i
 #include <MCP23017_Array.h>
 
 const int chipInArray = 4;             // number of MCP23017 chips in the array
+const int intBusPin= 2;                // pin of the controller connected to the I/O array interrupt bud
+int ledPin =1;                         // pin of the LED to turn on at interrupt trigger
 
-                                                                                        CHIP1               CHIP2
-                                                                       // PINS   [15-14  <-- 2-1-0]  [31-30  <-- 17-16]
-uint16_t pinSet[4] [chipInArray] = {0xAAAA, 0xAAAA, 0xAAAA, 0xAAAA};   // BIN = 0b1010101010101010, 0b1010101010101010, ...
+                                                                             CHIP1               CHIP2
+                                                             // PINS   [15-14  <-- 2-1-0]  [31-30  <-- 17-16]
+uint16_t [chipInArray] = {0xAAAA, 0xAAAA, 0xAAAA, 0xAAAA};   // BIN = 0b1010101010101010, 0b1010101010101010, ...
 
 MCP23017_Array My_Array(chipInArray);  // create the Array
 
 void setup() {
-  Wire.begin();                        // start I2C bus
+  Wire.begin();                                   // start I2C bus
 
-  My_Array.begin();                    // initialize the array
-  My_Array.pinsMode(INPUT_PULLUP);     // set all pin of the array as input
- 
+  My_Array.begin();                               // initialize the array
+  My_Array.pinsMode(INPUT_PULLUP);                // set all pin of the array as input
+  My_Array.digitalWrite(HIGH);                    // preset output pins HIGH
+  My_Array.enableInterrupts(chipInArray, FALLING) // enable interrupt for array pins
+
+  pinMode(intBusPin, INPUT_PULLUP);               // interrupts bus input
 }
 
 void loop() {
-    // blink LEDs 4 by 4
-  for (uint8_t count = 0; count< 4; count++)
-  {
-    My_Array.pinsMode(INPUT);                  // clear all output pins
-    My_Array.pinsMode(pinSet[count], OUTPUT);  // set pins OUTPUT from data array[]
-    delay(500);
+  if (digitalRead(intBusPin) == LOW) {
+    pinMode(ledPin , INPUT);                      // clear previous LED turned on
+    ledPin = readInterrupt() + 1;                 // turn on corresponding LED
+    pinMode(ledPin , OUTPUT);
   }
 }
 ```
