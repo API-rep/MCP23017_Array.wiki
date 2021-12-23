@@ -1,7 +1,4 @@
 ## readInterrupt()
-
- [+++ TBD: Note about interrupt structure (hold until cleared, only first one readed -> unsage regarding that) +++]
- 
 Get the pin who occure the interrupt event on interrupt bus.
 
 ## Syntax
