@@ -1,4 +1,4 @@
-clearInterrupt()
+## clearInterrupt()
  
 Clear interrupt event occure on interrupt bus.
 
