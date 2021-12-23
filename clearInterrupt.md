@@ -1,5 +1,3 @@
- [+++ TBD: Note about interrupt structure (hold until cleared, only first one readed -> unsage regarding that) +++]
-
 clearInterrupt()
  
 Clear interrupt event occure on interrupt bus.
@@ -9,6 +7,9 @@ Clear interrupt event occure on interrupt bus.
 
 ## Returns
 Nothing
+
+## Notes and Warnings
+
 
 ## Example
 Setup and watch I/O array interrupts bus
