@@ -45,9 +45,9 @@ void setup() {
 
 void loop() {
   if (digitalRead(intBusPin) == LOW) {
-    pinMode(ledPin , INPUT);                      // clear previous LED turned on
+    pinMode(ledPin, INPUT);                       // clear previous LED turned on
     ledPin = readInterrupt() + 1;                 // turn on corresponding LED
-    pinMode(ledPin , OUTPUT);
+    pinMode(ledPin, OUTPUT);
   }
 }
 ```
