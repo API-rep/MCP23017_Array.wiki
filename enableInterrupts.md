@@ -1,10 +1,10 @@
 ## enableInterrupts()
-Configures all or a set of pins to behave either as an input or an output.
+Configures interrupts for all or a set of pins.
 
 ## Syntax
-`pinsMode(MODE)` Setup all pins of the array into `MODE` 
+`enableInterrupts(MODE)` Setup interrupts for all pins 
 
-`pinsMode(pins[], MODE)` Setup a set of pin into `MODE`
+`enableInterrupts(pins[], MODE)` Setup interrupts for a set of pins 
 
 ## Parameters
 `pins[]`: the data array[] use to store wich pins to set the mode of. Allowed data types: `uint16_t`
