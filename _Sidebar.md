@@ -17,8 +17,8 @@
 
 ### Interrupts Management
 * [enableInterrupt(pin, MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupt)
-* [enableInterrupts(MODE)](http://link.com)
-* [enableInterrupts(pins[], MODE)](http://link.com)
+* [enableInterrupts(MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupts)
+* [enableInterrupts(pins[], MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupts)
 * [disableInterrupts()](http://link.com)
 * [disableInterrupt(pin)](http://link.com)
 * [disableInterrupts(pins[])](http://link.com)
