@@ -9,7 +9,7 @@ Clear interrupt event occure on interrupt bus.
 Nothing
 
 ## Notes and Warnings
-`clearInterrupt()` only reset interrupt bus without any value return. Use readInterrupt() if you had to get the pin who occure the interrupt.
+`clearInterrupt()` only reset interrupt bus without any value return. Use [readInterrupt()](https://github.com/API-rep/MCP23017_Array/wiki/readInterrupt) if you had to get the pin who occure the interrupt.
 
 ## Example
 Setup and watch I/O array interrupts bus
