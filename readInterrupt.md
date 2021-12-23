@@ -1,16 +1,14 @@
-readInterrupt()
+## readInterrupt()
 
  [+++ TBD: Note about interrupt structure (hold until cleared, only first one readed -> unsage regarding that) +++]
-
-clearInterrupt()
  
-Clear interrupt event occure on interrupt bus.
+Get the pin who occure the interrupt event on interrupt bus.
 
 ## Syntax
-`clearInterrupt()` 
+`readInterrupt()` 
 
 ## Returns
-Nothing
+int : 
 
 ## Notes and Warnings
 `clearInterrupt()` only reset interrupt bus without any value return. Use readInterrupt() if you had to get the pin who occure the interrupt.
