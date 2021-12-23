@@ -9,7 +9,7 @@ Clear interrupt event occure on interrupt bus.
 Nothing
 
 ## Notes and Warnings
-`clearInterrupt()` only reset interrupt bus without any value return. Use readInterrupt to get the
+`clearInterrupt()` only reset interrupt bus without any value return. Use readInterrupt() if you had to get the pin who occure the interrupt.
 
 ## Example
 Setup and watch I/O array interrupts bus
