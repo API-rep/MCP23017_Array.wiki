@@ -21,7 +21,7 @@ const int chipInArray = 4;                       // number of MCP23017 chips in 
 const int intBusPin= 2;                          // pin of the controller connected to the I/O array interrupt bud
 const int intArrayPin= 5;                        // Pin of the I/O array to enable interrupt
 
-MCP23017_Array My_Array(chipInArray);  // create the Array
+MCP23017_Array My_Array(chipInArray);            // create the Array
 
 void setup() {
   Wire.begin();                                  // start I2C bus
