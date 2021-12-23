@@ -51,5 +51,3 @@ void loop() {
   }
 }
 ```
-## See also
-[Arduino 2D Array[]](https://www.delftstack.com/howto/arduino/arduino-2d-array/) - Multidimentional array explanation
