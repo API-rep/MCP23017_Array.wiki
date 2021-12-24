@@ -22,6 +22,6 @@
 * [disableInterrupts()](https://github.com/API-rep/MCP23017_Array/wiki/disableInterrupts)
 * [disableInterrupt(pin)](https://github.com/API-rep/MCP23017_Array/wiki/disableInterrupt)
 * [disableInterrupts(pins[])](https://github.com/API-rep/MCP23017_Array/wiki/disableInterrupts)
-* [restoreInterrupts()](http://link.com)
+* [restoreInterrupts()](https://github.com/API-rep/MCP23017_Array/wiki/restoreInterrupts)
 * [clearInterrupt()](https://github.com/API-rep/MCP23017_Array/wiki/clearInterrupt)
 * [readInterrupt()](https://github.com/API-rep/MCP23017_Array/wiki/readInterrupt)
