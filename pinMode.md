@@ -13,7 +13,7 @@ Configures the specified pin to behave either as an input or an output.
 Nothing
 
 ## Example
-Blink LEDs tied to port with pinMode()
+Blink LEDs tied to port sequencialy with pinMode()
 ```
 #include <MCP23017_Array.h>
 
