@@ -13,7 +13,7 @@ Configures the specified pin to behave either as an input or an output.
 Nothing
 
 ## Example
-Blink LEDs tied to port sequencialy with pinMode()
+Blink LEDs tied to port sequencially with pinMode()
 ```
 #include <MCP23017_Array.h>
 
@@ -29,7 +29,7 @@ void setup() {
 }
 
 void loop() {
-    // blink each LEDs sequencialy
+    // blink each LEDs sequencially
   for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
   {
     My_Array.pinMode(pin, OUTPUT);
