@@ -5,7 +5,7 @@ Enable interrupt for a pin of the array.
 `enableInterrupt(pin, MODE)` 
 
 ## Parameters
-`pin`: the pin to configure. Allowed data types: `uint16_t`
+`pin`: the pin to configure. Allowed data types: `int`
 
 `MODE`: the mode to set the pin. Allowed value: `CHANGE`, `FALLING `or `RISING`.
 
