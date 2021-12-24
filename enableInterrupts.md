@@ -24,7 +24,7 @@ Setup interrupt for pair pins and turn on the LED tied to the next pin when an i
 
 const int chipInArray = 4;             // number of MCP23017 chips in the array
 const int intBusPin= 2;                // pin of the controller connected to the I/O array interrupt bud
-int ledPin =1;                         // pin of the LED to turn on at interrupt trigger
+int ledPin = LED_BUILTIN;              // Bultin LED to turn on at interrupt trigger
 
                                                                              CHIP1               CHIP2
                                                              // PINS   [15-14  <-- 2-1-0]  [31-30  <-- 17-16]
