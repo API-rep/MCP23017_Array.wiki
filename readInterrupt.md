@@ -12,7 +12,7 @@ If most than one pin occure the interrupt, only the first one number will be ret
 Also, after the read, interrupt event will be automaticly cleared and the bus released.
 
 ## Example
-Setup and watch I/O array interrupts bus
+Setup interrupts for all pins and write over serial the pin number who occure an interrupt
 ```
 #include <MCP23017_Array.h>
 
