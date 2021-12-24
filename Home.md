@@ -10,20 +10,21 @@ After that, an instance of the MCP23017_Array class should be done to initialize
 
 `MCP23017_Array My_Array(chipInArray);`
 
-In the setup () section of your code, place the [begin()] (https://github.com/API-rep/MCP23017_Array/wiki/begin) function to start the array. Special optional I2C parameters can be parsed here.
+In the setup () section of your code, place the [begin()](https://github.com/API-rep/MCP23017_Array/wiki/begin) function to start the array. Special optional I2C parameters can be parsed here.
 
 `My_Array.begin();`
 
 ## Ports Manipulation
-Each port of the array is independent and can be configured like a classic Arduino pin via `pinMode (pin, MODE)` function. For convenience, `pinsMode (MODE)` and `pinsMode (bitset[], MODE)` functions are also available to set up all or a set of pins at the same time. 
+Each port of the array is independent and can be configured like a classic Arduino pin via `pinMode(pin, MODE)` function. For convenience, `pinsMode(MODE)` and `pinsMode(bitset[], MODE)` functions are also available to set up all or a set of pins at the same time. 
 
-Reading and writing a pin can do with `digitalRead (pin)` and `digitalWrite (pin, VALUE)` functions. In the same way, all pins can be written with `digitalWrite (VALUE)` or `writeArray (value[])` for a set of pins. A read of the whole array is done with the function `readArray (value[])`.
+Reading and writing a pin can do with `digitalRead(pin)` and `digitalWrite(pin, VALUE)` functions. In the same way, all pins can be written with `digitalWrite(VALUE)` or `writeArray(value[])` for a set of pins. A read of the whole array is done with the function `readArray(value[])`.
 
 ## Interrupts Management
 Interrupts features of the MCP23017 are also accessible through the library. Like ports manipulation, interrupt management include a set of functions to enable or disable interrupts for one, few or all pins of the array.
 
-To be used, all INTA and/or INTB outputs of each chip have to be connected on an active low open-drain bus. This one is usually connected to an input (pullup) pin of the controller or other gate of logic device. Once triggered, interrupt bus remain LOW until a [clearInterrupt()] (https://github.com/API-rep/MCP23017_Array/wiki/clearInterrupt) or [readInterrupt()] (https://github.com/API-rep/MCP23017_Array/wiki/readInterrupt) is called.
+To be used, all INTA and/or INTB outputs of each chip have to be connected on an active low open-drain bus. This one is usually connected to an input (pullup) pin of the controller or other gate of logic device. Once triggered, interrupt bus remain LOW until a [clearInterrupt()](https://github.com/API-rep/MCP23017_Array/wiki/clearInterrupt) or [readInterrupt()](https://github.com/API-rep/MCP23017_Array/wiki/readInterrupt) is called.
 
+[ert](ertert)
 ## Hardware Setup
 MCP23017 is available in a common DIP format or on breakout boards for SMD IC. Ensure that your own/future device have A0-A1-A2 ports exposed to properly configure I2C address of each chip.
 
