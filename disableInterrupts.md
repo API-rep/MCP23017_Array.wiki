@@ -1,1 +1,42 @@
-disableInterrupts()
+## disableInterrupts()
+Disable interrupts for all or a set of pins.
+
+## Syntax
+`disableInterrupts()` Disable interrupts for all pins 
+
+`disableInterrupts(pins[])` Disable interrupts for a set of pins 
+
+## Parameters
+`pins[]`: the data array[] use to store wich pins to disable. Allowed data types: `uint16_t`
+
+## Returns
+Nothing
+
+## Notes and Warnings
+A pinset disabled by `disableInterrupts()` can be restore with a `restoreInterrupts()`.
+The pins[] array is in bitbool mode. See explanation page ... (TDB)
+
+## Example
+Setup interrupt for all pins and disable them once triggered.
+```
+#include <MCP23017_Array.h>
+
+const int chipInArray = 4;             // number of MCP23017 chips in the array
+const int intBusPin= 2;                // pin of the controller connected to the I/O array interrupt bus
+
+void setup() {
+  Wire.begin();                                   // start I2C bus
+
+  My_Array.begin();                               // initialize the array
+  My_Array.pinsMode(INPUT_PULLUP);                // set all pin of the array as input
+  My_Array.enableInterrupts(FALLING)              // enable interrupt for array pins
+
+  pinMode(intBusPin, INPUT_PULLUP);               // interrupts bus input
+}
+
+void loop() {
+  if (digitalRead(intBusPin) == LOW) {            // disable interrupts once triggered
+    disableInterrupts();
+  }
+}
+```
