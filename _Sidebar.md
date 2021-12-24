@@ -20,7 +20,7 @@
 * [enableInterrupts(MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupts)
 * [enableInterrupts(pins[], MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupts)
 * [disableInterrupts()](http://link.com)
-* [disableInterrupt(pin)](http://link.com)
+* [disableInterrupt(pin)](https://github.com/API-rep/MCP23017_Array/wiki/disableInterrupt)
 * [disableInterrupts(pins[])](http://link.com)
 * [restoreInterrupts()](http://link.com)
 * [clearInterrupt()](https://github.com/API-rep/MCP23017_Array/wiki/clearInterrupt)
