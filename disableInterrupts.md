@@ -13,7 +13,7 @@ Disable interrupts for all or a set of pins.
 Nothing
 
 ## Notes and Warnings
-A pinset disabled by `disableInterrupts()` can be restore with a `restoreInterrupts()`.
+An interrupt pinset disabled by `disableInterrupts()` can be restore with a `restoreInterrupts()`.
 The pins[] array is in bitbool mode. See explanation page ... (TDB)
 
 ## Example
