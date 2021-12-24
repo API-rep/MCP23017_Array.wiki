@@ -5,19 +5,18 @@ Disable interrupt for a pin of the array.
 `disableInterrupt(pin)` 
 
 ## Parameters
-`pin`: the pin to Clear. Allowed data types: `int`
+`pin`: the pin to clear. Allowed data types: `int`
 
 ## Returns
 Nothing
 
 ## Example
-Setup and watch I/O array interrupts bus
+Setup interrupts for all pin except one
 ```
 #include <MCP23017_Array.h>
 
 const int chipInArray = 4;                       // number of MCP23017 chips in the array
-const int intBusPin= 2;                          // pin of the controller connected to the I/O array interrupt bud
-const int intArrayPin= 5;                        // Pin of the I/O array to enable interrupt
+const int noIntPin = 5;                          // Pin of the I/O array to not set interrupt
 
 MCP23017_Array My_Array(chipInArray);            // create the Array
 
@@ -26,17 +25,14 @@ void setup() {
 
   My_Array.begin();                              // initialize the array
   My_Array.pinsMode(INPUT_PULLUP);               // set all pin of the array as input
-  My_Array.enableInterrupt(intArrayPin, FALLING) // enable interrupt for array pin
+  My_Array.enableInterrupts(FALLING);            // enable interrupt for all pin ...
+  My_Array.disableInterrupt(noIntPin);           // ... except for noIntPin
 
   pinMode(intBusPin, INPUT_PULLUP);              // interrupts bus input
 }
 
 void loop() {
-  if (digitalRead(intBusPin) == LOW) {
-    // do something
-
-   My_Array.clearInterrupt();                    // reset interrupt bus
-  }
+  // do something
 }
 ```
 ## See also
