@@ -38,7 +38,7 @@ void loop() {
 }
 ```
 
-Blink LEDs tied to port with digitalWrite()
+Blink LEDs tied to port Sequentially with digitalWrite()
 ```
 #include <MCP23017_Array.h>
 
@@ -55,7 +55,7 @@ void setup() {
 }
 
 void loop() {
-    // blink each LEDs sequencialy
+    // blink each LEDs Sequentially
   for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
   {
     My_Array.digitalWrite(pin, HIGH);
