@@ -18,7 +18,7 @@ Setup and watch I/O array interrupts bus
 #include <MCP23017_Array.h>
 
 const int chipInArray = 4;                       // number of MCP23017 chips in the array
-const int intBusPin = 2;                         // pin of the controller connected to the I/O array interrupt bud
+const int intBusPin = 2;                         // pin of the controller connected to the I/O array interrupt bus
 const int intPin = 5;                            // Pin of the I/O array to enable interrupt
 
 MCP23017_Array My_Array(chipInArray);            // create the Array
