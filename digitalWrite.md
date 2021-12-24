@@ -36,9 +36,9 @@ void loop() {
   for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
   {
     My_Array.digitalWrite(pin, HIGH);
-    delay(500);
+    delay(50);
     My_Array.digitalWrite(LOW);
-    delay(500);
+    delay(50);
   }
 }
 ```
