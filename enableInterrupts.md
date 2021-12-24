@@ -1,5 +1,5 @@
 ## enableInterrupts()
-Configures interrupts for all or a set of pins.
+Enable interrupts for all or a set of pins.
 
 ## Syntax
 `enableInterrupts(MODE)` Setup interrupts for all pins 
