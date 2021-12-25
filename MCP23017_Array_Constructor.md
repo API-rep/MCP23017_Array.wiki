@@ -1,5 +1,5 @@
 # MCP23017_Array
-It is the constructor of the MCP23017_Array class and must be declared for each I/O array that you need.
+It is the constructor of the MCP23017_Array class and must be invoked for each I/O array that you need
 
 ## Syntax
 `MCP23017_Array(chipInArray)`
@@ -15,4 +15,4 @@ It is the constructor of the MCP23017_Array class and must be declared for each 
 Nothing
 
 ## Notes and Warnings
-All the I2C address of the chips must be consecutive. These can be set by tying A1-A2-A3 ports to ground or VCC to get an address in the range of 0x20 to 0x27. If another base address is specified, ensure that `chipInArray + arrayAddress` do not exceed 0x28 to keep adressing in range.
+All I2C address of the chips must be consecutive. These can be set by tying A1-A2-A3 ports to ground or VCC to set an address in the range of 0x20 to 0x27 (see MCP23017 datasheet for more information). If another base address (arrayAddress) is specified, ensure that `chipInArray + arrayAddress` **do not exceed 0x28** to keep I2C query in the right range.
