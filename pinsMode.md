@@ -48,7 +48,7 @@ Blink LEDs with pinsMode() and data[] bitset
 
 const int chipInArray = 4;             // number of MCP23017 chips in the array
 
-                                                       CHIP1               CHIP2
+//                                                     CHIP1               CHIP2
 uint16_t pinSet[4] [chipInArray] = {   // PINS   [15-14  <-- 2-1-0]  [31-30  <-- 17-16] 
   {0x1111, 0x1111, 0x1111, 0x1111},    // BIN = 0b0001000100010001, 0b0001000100010001, ...
   {0x2222, 0x2222, 0x2222, 0x2222},    //     = 0b0010001000100010, 0b0010001000100010, ...
@@ -60,6 +60,7 @@ MCP23017_Array My_Array(chipInArray);  // create the Array
 
 void setup() {
   Wire.begin();                        // start I2C bus
+
   My_Array.begin();                    // initialize the array
   My_Array.pinsMode(INPUT);            // set all pin of the array as input
   My_Array.digitalWrite(HIGH);         // (pre)set pins HIGH
