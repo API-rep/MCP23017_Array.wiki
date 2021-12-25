@@ -1,5 +1,5 @@
 # begin()
-Initialize the array and configure all chips of the array with defaults settings
+Initialize the array and configure all chips with default settings
 
 ## Syntax
 `begin()`
