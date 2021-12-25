@@ -33,9 +33,9 @@ void loop() {
   for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
   {
     My_Array.pinMode(pin, OUTPUT);
-    delay(500);
+    delay(50);
     My_Array.pinMode(pin, INPUT);
-    delay(500);
+    delay(50);
   }
 }
 ```
