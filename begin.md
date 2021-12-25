@@ -13,7 +13,7 @@ Initialize the array and configure all chips with default settings
 Nothing
 
 ## Example
-Example with a custom I2C bus setting
+Use second I2C bus of arduino DUE
 ```
 #include <MCP23017_Array.h>
 
@@ -22,7 +22,7 @@ MCP23017_Array My_Array(chipInArray);   // create the Array
 
 void setup() {
   Wire1.begin();                        // start second I2C bus (Arduino DUE i.e.)
-  My_Array.begin(Wire1);                // initialize the array with a custom Wire bus
+  My_Array.begin(&Wire1);                // initialize the array with a custom Wire bus
 }
 
 void loop() {
