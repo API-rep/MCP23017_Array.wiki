@@ -14,7 +14,7 @@ nothing, but write `value[]` array declared in main code.
 ... (WIP) Same as other array write/mode, format is "bitBool" (and bit for a same chip inverted)
 
 ## Example
-Read pins of 2 MCP23017 chips and write their value on an other chip array.
+Read pins of a chip array and write their value into another one.
 ```
 #include <MCP23017_Array.h>
 
