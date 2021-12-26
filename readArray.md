@@ -35,9 +35,7 @@ void setup() {
 }
 
 void loop() {
-    // read inputArray pins state and store it into mirroArray[]
-  inputArray.readArray(mirrorArray);
-    // write mirroArray[] to outputArray pins
-  outputArray.writeArray(mirrorArray);
+  inputArray.readArray(mirrorArray);    // read inputArray pins state and store it into mirroArray[]
+  outputArray.writeArray(mirrorArray);  // write mirroArray[] to outputArray pins
 }
 ```
