@@ -21,8 +21,8 @@ MCP23017_Array My_Array(chipInArray);  // create the Array
 void setup() {
   Serial.begin(9600);                  // start serial bus 
   Wire.begin();                        // start I2C bus
-  My_Array.begin();                    // initialize the array
 
+  My_Array.begin();                    // initialize the array
   My_Array.pinsMode(INPUT);            // set all pin of the array as input
 }
 
@@ -31,7 +31,7 @@ void loop() {
   for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
   {
     int value = My_Array.digitalRead(pin);
-    Serial.println("Pin "); Serial.println(pin); Serial.println(" is ");
+    Serial.print("Pin "); Serial.print(pin); Serial.print(" is ");
 
      if(value == 1) {
        Serial.println(HIGH);
