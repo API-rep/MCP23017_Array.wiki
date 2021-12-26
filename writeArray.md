@@ -2,7 +2,7 @@
 Write a `HIGH` or a `LOW` value to a set of pin(s).
 
 ## Syntax
-`writeArray(pins[], VALUE)`:
+`writeArray(pins[], VALUE)`
 
 ## Parameters
 `pins[]`: the data array[] use to store wich pins to set the `HIGH/LOW` value of. Allowed data types: `uint16_t`
