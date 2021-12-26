@@ -13,7 +13,7 @@ Enable interrupt for a pin of the array.
 Nothing
 
 ## Example
-Setup and watch I/O array interrupts bus
+Setup interrupt for `intPin` and watch interrupt bus to detect trigger
 ```
 #include <MCP23017_Array.h>
 
