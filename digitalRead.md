@@ -23,7 +23,7 @@ void setup() {
   Wire.begin();                        // start I2C bus
 
   My_Array.begin();                    // initialize the array
-  My_Array.pinsMode(INPUT);            // set all pin of the array as input
+  My_Array.pinsMode(INPUT_PULLUP);     // set all pin of the array as input
 }
 
 void loop() {
@@ -34,10 +34,10 @@ void loop() {
     Serial.print("Pin "); Serial.print(pin); Serial.print(" is ");
 
      if(value == 1) {
-       Serial.println(HIGH);
+       Serial.println("HIGH");
      }
      else {
-       Serial.println(LOW);
+       Serial.println("LOW");
      }
     delay(500);
   }
