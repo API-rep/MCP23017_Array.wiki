@@ -13,7 +13,7 @@ Enable interrupt for a pin of the array.
 Nothing
 
 ## Example
-Setup interrupt for `intPin` and watch interrupt bus to detect trigger
+Set interrupt for `intPin` and print over serial when it occure
 ```
 #include <MCP23017_Array.h>
 
@@ -24,6 +24,7 @@ const int intPin = 5;                            // Pin of the I/O array to enab
 MCP23017_Array My_Array(chipInArray);            // create the Array
 
 void setup() {
+  Serial.begin(9600);                  // start serial bus 
   Wire.begin();                                  // start I2C bus
 
   My_Array.begin();                              // initialize the array
@@ -34,10 +35,11 @@ void setup() {
 }
 
 void loop() {
-  if (digitalRead(intBusPin) == LOW) {
-    // do something
+  if (digitalRead(intBusPin) == LOW) {           // watch interrupt bus
+    Serial.print("Interrupt occure for pin ");
+    Serial.println(pin);
 
-   My_Array.clearInterrupt();                    // reset interrupt bus
+    My_Array.clearInterrupt();                    // reset interrupt bus
   }
 }
 ```
