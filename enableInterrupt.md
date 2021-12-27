@@ -24,7 +24,7 @@ const int intPin = 5;                            // Pin of the I/O array to enab
 MCP23017_Array My_Array(chipInArray);            // create the Array
 
 void setup() {
-  Serial.begin(9600);                  // start serial bus 
+  Serial.begin(9600);                            // start serial bus 
   Wire.begin();                                  // start I2C bus
 
   My_Array.begin();                              // initialize the array
