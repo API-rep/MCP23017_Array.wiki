@@ -37,7 +37,7 @@ void setup() {
 void loop() {
   if (digitalRead(intBusPin) == LOW) {           // watch interrupt bus
     Serial.print("Interrupt occure for pin ");
-    Serial.println(pin);
+    Serial.println(intPin);
 
     My_Array.clearInterrupt();                    // reset interrupt bus
   }
