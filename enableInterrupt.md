@@ -28,7 +28,7 @@ void setup() {
 
   My_Array.begin();                              // initialize the array
   My_Array.pinsMode(INPUT_PULLUP);               // set all pin of the array as input
-  My_Array.enableInterrupt(intPin, FALLING)      // enable interrupt for intPin
+  My_Array.enableInterrupt(intPin, FALLING);     // enable interrupt for intPin
 
   pinMode(intBusPin, INPUT_PULLUP);              // interrupts bus input
 }
