@@ -1,0 +1,2 @@
+Warning, falling and rizing interrupt differ than arduino interrupts. That mean that interrupt will remain active until return to default state of the pin. If interrupt condition remain true, a clearInterupt will not reset interrupt bus.
+So falling will be best suited with LOW keyword and rizing with HIGH keyword (if arduino #defined does not conflict with "change" keyword).
