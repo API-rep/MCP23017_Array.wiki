@@ -5,8 +5,8 @@ So falling will be best suited with LOW keyword and rizing with HIGH keyword (if
 Interrupts of MCP23017 is quite a bit different from Arduino's ones and need some explanations to be used.
 
 ## Interrupt bus:
-A single MCP23017 use INTA and INTB ports to notify interrupts trigger. Each of these ports can be configured to different manner to fit your need (A/B mirrored, opendrain outputs or active high/low ...).
-For this library, the best way to "concatenate" all of these ports was to use an active low open drain bus. This principe is widely (This bus have been designed to act 
+A single MCP23017 use INTA and INTB ports to notify interrupts trigger. Each of these ports can be configured to different manner to fit your need (A/B mirrored, opendrain or active high/low outputs ...).
+For this library, the best way to "concatenate" all of these ports was to set an active low open drain bus. This principe is widely use in communication protocol where multiple client share the same bus. By this, if one or more 23017 chip detect an interrupt, INTA AND INTB ports (they are mirrored) are put to GND until interrupt reset. Once done, INTx ports come back to they default opendrain state (pending).
 
 `begin(*theWire)`
 
