@@ -1,4 +1,4 @@
-# Note about interrupts:
+# About Interrupts:
 Interrupts of MCP23017 is quite a bit different from Arduino's ones and need some explanations to be used.
 
 ## Interrupt bus:
