@@ -17,12 +17,13 @@ MCP23017 offers 3 differents conditions to generate interrupts from a pin state:
 * `ON_HIGH` generate an interrupt when an pin is HIGH
 
 `CHANGE` act like Arduino's standard interrupt statement and interrupt bus have to be cleared by the call of clearInterrupt() or
-readInterrupt(). `ON_LOW` and `ON_HIGH` are also similar to standand falling and rising statements **except** for interrupt bus reset condition. An `ON_LOW` interrupt will reset **ONLY** if its attached pin **GO BACK** to default HIGH state **AND** after the call of clearInterrupt() or readInterrupt(). The `ON_HIGH` statement will follow the same logic too for a HIGH state.
+readInterrupt(). `ON_LOW` and `ON_HIGH` are also similar to standand falling and rising statements **except** for interrupt bus reset condition. An `ON_LOW` interrupt will reset **ONLY** if its attached pin **GO BACK** to default HIGH state **AND** after the call of clearInterrupt() or readInterrupt(). The `ON_HIGH` statement will follow the same logic too.
 
 However, some logic in your code could easily help you to to go beyond this. 
 
 ## Example
-Use second I2C bus of arduino DUE
+Run code once for `ON_LOW` and `ON_HIGH` statement
+
 ```
 Example code
 ```
