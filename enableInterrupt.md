@@ -7,7 +7,7 @@ Enable interrupt for a pin of the array.
 ## Parameters
 `pin`: the pin to configure. Allowed data types: `int`
 
-`MODE`: the mode to set the pin. Allowed value: `CHANGE`, `FALLING `or `RISING`.
+`MODE`: the mode to set the pin. Allowed value: `CHANGE`, `ON_LOW`or `ON_HIGH`.
 
 ## Returns
 Nothing
