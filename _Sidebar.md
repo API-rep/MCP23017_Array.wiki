@@ -16,6 +16,7 @@
 * [readArray(value[])](https://github.com/API-rep/MCP23017_Array/wiki/readArray)
 
 ### Interrupts Management
+* [Note about interrupt](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupt)
 * [enableInterrupt(pin, MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupt)
 * [enableInterrupts(MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupts)
 * [enableInterrupts(pins[], MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupts)
