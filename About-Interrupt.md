@@ -37,10 +37,6 @@ void loop() {
   }
 }
 ```
-Simulate falling statement  
 
-```
-code here
-```
 ## See also
 [Arduino interrupts reference](https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/)
