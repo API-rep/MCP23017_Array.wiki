@@ -9,7 +9,7 @@ Enable interrupts for all or a set of pins.
 ## Parameters
 `pins[]`: the data array[] use to store wich pins to set the mode of. Allowed data types: `uint16_t`
 
-`MODE`: the mode to set the pins. Allowed value: `CHANGE`, `FALLING `or `RISING`.
+`MODE`: the mode to set the pins. Allowed value: `CHANGE`, `ON_LOW`or `ON_HIGH`.
 
 ## Returns
 Nothing
