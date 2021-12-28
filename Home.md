@@ -22,7 +22,7 @@ Reading and writing a pin can do with `digitalRead(pin)` and `digitalWrite(pin, 
 ## Interrupts Management
 Interrupts features of the MCP23017 are also accessible through the library. Like ports manipulation, interrupt management include a set of functions to enable or disable interrupts for one, few or all pins of the array.
 
-To be used, all INTA and/or INTB outputs of each chip have to be connected on an active low open-drain bus. This one is usually connected to an input (pullup) pin of the controller or other gate of logic device. Once triggered, interrupt bus remain LOW until a `clearInterrupt()` or `readInterrupt()` is called.
+To be used, all INTA and/or INTB outputs of each chip have to be connected on an active low open-drain bus. This one is usually connected to an input (pullup) pin of the controller or other gate of logic device. Once triggered, interrupt bus remain LOW until a `clearInterrupt()` or `readInterrupt()` is called and reset conditions meets. See ["About Interrupt"](https://github.com/API-rep/MCP23017_Array/wiki/About-Interrupt) page for more informations about this.
 
 ## Hardware Setup
 MCP23017 is available in a common DIP format or on breakout boards for SMD IC. Ensure that your own/future device have A0-A1-A2 ports exposed to properly configure I2C address of each chip.
