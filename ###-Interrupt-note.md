@@ -6,11 +6,9 @@ Interrupts of MCP23017 is quite a bit different from Arduino's ones and need som
 
 ## Interrupt bus:
 A single MCP23017 use INTA and INTB ports to notify interrupts trigger. Each of these ports can be configured to different manner to fit your need (A/B mirrored, opendrain or active high/low outputs ...).
-For this library, the best way to "concatenate" all of these ports was to set an active low open drain bus. This principe is widely use in communication protocol where multiple client share the same bus. By this, if one or more 23017 chip detect an interrupt, INTA AND INTB ports (they are mirrored) are put to GND until interrupt reset. Once done, INTx ports come back to they default opendrain state (pending).
+For this library, the best way to "concatenate" all of these ports was to set an active low open drain bus. This principe is widely use in communication protocol where multiple client share the same bus. By this, if one or more 23017 chip detect an interrupt, mirrored INTA AND INTB ports are put to GND (LOW) until interrupt reset. Once done, INTx ports come back to they default pending state keep HIGH by the bus pullup resistor.
 
-`begin(*theWire)`
-
-## Parameters
+## Interrupts conditions:
 `*theWire`: custom Wire instance to use for I2C communication
 
 ## Returns
