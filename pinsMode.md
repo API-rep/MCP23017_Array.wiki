@@ -7,7 +7,7 @@ Configures all or a set of pins to behave either as an input or an output.
 `pinsMode(pins[], MODE)` Setup a set of pin into `MODE`
 
 ## Parameters
-`pins[]`: the data array[] use to store wich pins to set the mode of. Allowed data types: `uint16_t`
+`pins[]`: the array use to store pins modes. data types: `uint16_t[n]` with `n` = number of MCP23017 chips and a 16bits ["bitbool"](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format) data structure.
 
 `MODE`: the mode to set the pins. Allowed value: `INPUT`, `OUTPUT`, or `INPUT_PULLUP`.
 
