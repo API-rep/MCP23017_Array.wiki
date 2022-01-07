@@ -7,7 +7,7 @@ Enable interrupts for all or a set of pins.
 `enableInterrupts(pins[], MODE)` Setup interrupts for a set of pins 
 
 ## Parameters
-`pins[]`: the array use to get which pins to enable. data types: `uint16_t[n]` with `n` = number of MCP23017 chips and a 16bits ["Bitbool"](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format) data structure.
+`pins[]`: the array use to get which pins to enable. data types: `uint16_t[n]` with `n` = number of MCP23017 chips and a 16bits ["Bitbool"](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format) data structure. Pin with `HIGH` bits (=1) have interrupted enabled and pins with`LOW` bit (=0) are left unchanged.
 
 `MODE`: the mode to set the pins. Allowed value: `CHANGE`, `ON_LOW`or `ON_HIGH`.
 
