@@ -12,9 +12,6 @@ Write a `HIGH` or a `LOW` value to a set of pin(s).
 ## Returns
 Nothing
 
-## Notes and Warnings
-The pins[] array use the same "byteBol" structure than [pinsMode(pin[], MODE)](https://github.com/API-rep/MCP23017_Array/wiki/pinsMode#notes-and-warnings). A TRUE bit will modify it's corresponding pin to `VALUE` and a FALSE bit will left pin unchanged.
-
 ## Example
 Blink LEDs with writeArray() and data[] bitset
 ```
