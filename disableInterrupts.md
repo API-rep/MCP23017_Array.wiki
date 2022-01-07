@@ -7,7 +7,7 @@ Disable interrupts for all or a set of pins.
 `disableInterrupts(pins[])` Disable interrupts for a set of pins 
 
 ## Parameters
-`pins[]`: `pins[]`: the array use to get which pins to disable. data types: `uint16_t[n]` with `n` = number of MCP23017 chips and a 16bits ["Bitbool"](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format) data structure.
+`pins[]`: `pins[]`: the array use to get which pins to disable. data types: `uint16_t[n]` with `n` = number of MCP23017 chips and a 16bits ["Bitbool"](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format) data structure. Pin with `HIGH` bits (=1) have interrupted diabled and pins with`LOW` bit (=0) are left unchanged.
 
 ## Returns
 Nothing
