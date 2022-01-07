@@ -1,3 +1,8 @@
+# About Bitbool Format:
+For memory optimisation, this library use a "TrueBit" data structure to read or write pins values and modes.  
+
+## Interrupt bus:
+A single MCP23017 use INTA and INTB ports to notify interrupts triggers. Each of these ports can be configured to different manners to fit your need (A/B mirrored, open-drain or active high/low outputs ...). For this library, the best way to "concatenate" all of these ports was to set an active low open drain bus. This principle is widely used in communication protocols where multiple clients share the same bus.
 About Bitibool Format ...
 
 //                                                     CHIP1               CHIP2
