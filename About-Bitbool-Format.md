@@ -18,4 +18,4 @@ As result, the following data array structure with `n` = number of 23017 chips i
 ```
 uint16_t [n] = {0bxxxxxxxxxxxxxxxx, 0bxxxxxxxxxxxxxxxx, ... , 0bxxxxxxxxxxxxxxxx}
 ```
-Unfortunately, due to binary notation, pin boolean value are ordered from right to left for each chips 16 bits values.
+Unfortunately, due to binary notation, pin boolean value are ordered from right to left for each chips 16 bits values. This is not realy intuitive.
