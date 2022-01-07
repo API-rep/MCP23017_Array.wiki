@@ -5,7 +5,7 @@ Write a `HIGH` or a `LOW` value to a set of pin(s).
 `writeArray(pins[], VALUE)`
 
 ## Parameters
-`pins[]`: the array use to select pins to assign value. data types: `uint16_t[n]` with `n` = number of MCP23017 chips and a 16bits ["bitbool"](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format) data structure.
+`pins[]`: the array use to get which pins to write. data types: `uint16_t[n]` with `n` = number of MCP23017 chips and a 16bits ["bitbool"](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format) data structure.
 
 `VALUE`: the value to set the pin. Allowed value: `HIGH` or `LOW`
 
