@@ -17,7 +17,9 @@
 
 ### Interrupts Management
 [About Interrupt](https://github.com/API-rep/MCP23017_Array/wiki/About-Interrupt)
+
 [About Bitbool Format](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format)
+
 * [enableInterrupt(pin, MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupt)
 * [enableInterrupts(MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupts)
 * [enableInterrupts(pins[], MODE)](https://github.com/API-rep/MCP23017_Array/wiki/enableInterrupts)
