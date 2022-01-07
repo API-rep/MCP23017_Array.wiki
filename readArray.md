@@ -5,7 +5,7 @@ Read all pins and store their value into an array[].
 `readArray(value[])`
 
 ## Parameters
-`value[]`: the array use to store pins values. data types: `uint16_t[n]` with `n` = number of MCP23017 chips
+`value[]`: the array use to store pins values. data types: `uint16_t[n]` with `n` = number of MCP23017 chips and a 16bits ["bitbool"](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format) data structure.
 
 ## Returns
 nothing, but write `value[]` array declared in main code.
