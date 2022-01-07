@@ -7,14 +7,13 @@ Disable interrupts for all or a set of pins.
 `disableInterrupts(pins[])` Disable interrupts for a set of pins 
 
 ## Parameters
-`pins[]`: `pins[]`: the array use to get which pins to disable. data types: `uint16_t[n]` with `n` = number of MCP23017 chips and a 16bits ["bitbool"](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format) data structure.
+`pins[]`: `pins[]`: the array use to get which pins to disable. data types: `uint16_t[n]` with `n` = number of MCP23017 chips and a 16bits ["Bitbool"](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format) data structure.
 
 ## Returns
 Nothing
 
 ## Notes and Warnings
 An interrupt pinset disabled by `disableInterrupts()` can be restore with a `restoreInterrupts()`.
-The pins[] array is in bitbool mode. See explanation page ... (TDB)
 
 ## Example
 Setup interrupt for all pins and disable them once triggered.
