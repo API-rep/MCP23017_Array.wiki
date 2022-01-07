@@ -5,19 +5,17 @@ If you look at the [bool data type](https://www.arduino.cc/reference/en/language
 
 To solve this problem, programmers works with binary notation to store 8 boolean values into a byte. Refeer to Arduino playground for a nice explanation of [bit vs bool format](https://playground.arduino.cc/Code/BitMath/#bit_vs_bool).
 
-In this case, pin's Bitbool format use the following scheme:
+In this case, pin's bitbool are stored on 2 bytes per MCP27017 chips (=16 bits fot it's 16 ports) and use the following scheme:
+```
+        <------------- MCP23017 CHIP 1 --------------->   ║   <------------- MCP23017 CHIP 2 ---------------> ║   <--- CHIP 3
+PINS -> 15|14|13|12|11|10|09|08|07|06|05|04|03|02|01|00   ║   31|30|29|28|27|26|25|24|23|22|21|20|19|18|17|16 ║   32|33|34 ...
+BITS -> 15|14|13|12|11|10|09|08|07|06|05|04|03|02|01|00   ║   15|14|13|12|11|10|09|08|07|06|05|04|03|02|01|00 ║   15|14|13 ...
+BIN = 0b x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x   ║ 0b x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x ║ 0b x  x  x ...
+    = 0bxxxxxxxxxxxxxxxx                                  ║ 0bxxxxxxxxxxxxxxxx
+```
+As result, the following data array structure with `n` = number of 23017 chips in the array and `x` = the boolean value for the matching pin.
 
-
-
-
-## Interrupt bus:
-A single MCP23017 use INTA and INTB ports to notify interrupts triggers. Each of these ports can be configured to different manners to fit your need (A/B mirrored, open-drain or active high/low outputs ...). For this library, the best way to "concatenate" all of these ports was to set an active low open drain bus. This principle is widely used in communication protocols where multiple clients share the same bus.
-About Bitibool Format ...
-
-//                                                     CHIP1               CHIP2
-uint16_t pinSet[4] [chipInArray] = {   // PINS   [15-14  <-- 2-1-0]  [31-30  <-- 17-16] 
-  {0x1111, 0x1111, 0x1111, 0x1111},    // BIN = 0b0001000100010001, 0b0001000100010001, ...
-  {0x2222, 0x2222, 0x2222, 0x2222},    //     = 0b0010001000100010, 0b0010001000100010, ...
-  {0x4444, 0x4444, 0x4444, 0x4444},    //     = 0b0100010001000100, 0b0100010001000100, ...
-  {0x8888, 0x8888, 0x8888, 0x8888}     //     = 0b1000100010001000, 0b1000100010001000, ...
-};
+```
+uint16_t [n] = {0bxxxxxxxxxxxxxxxx, 0bxxxxxxxxxxxxxxxx, ... , 0bxxxxxxxxxxxxxxxx}
+```
+Unfortunately, due to binary notation, pin boolean value are ordered from right to left for each chips 16 bits values.
