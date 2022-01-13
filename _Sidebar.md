@@ -29,4 +29,7 @@
 
 ### Utilities
 [About Bitbool Format](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitbool-Format)
-* bitoolArray ...
+*  [truebitSet(bitset[], pin)](https://github.com/API-rep/MCP23017_Array/wiki/truebitSet)
+*  [truebitClear(bitset[], pin)](https://github.com/API-rep/MCP23017_Array/wiki/truebitClear)
+*  [truebitRead(bitset[], pin)](https://github.com/API-rep/MCP23017_Array/wiki/truebitSet)
+*  [truebitFormat(bitset[])](https://github.com/API-rep/MCP23017_Array/wiki/truebitSet)
