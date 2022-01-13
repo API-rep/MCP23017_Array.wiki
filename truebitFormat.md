@@ -1,5 +1,5 @@
 # truebitFormat()
-Format a "human readable" biset data structure into a truebit one and vice versa.
+Format a non standard "human readable" biset data structure into a truebit one and vice versa.
 
 ## Syntax
 `truebitFormat(bitset[], pin)`
