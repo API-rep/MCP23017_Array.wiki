@@ -10,9 +10,6 @@ Read all pins and store their value into an array[].
 ## Returns
 nothing, but write `value[]` array declared in main code.
 
-## Notes and Warnings
-... (WIP) Same as other array write/mode, format is "bitBool" (and bit for a same chip inverted)
-
 ## Example
 Read pins of a chip array and write their value into another one.
 ```
