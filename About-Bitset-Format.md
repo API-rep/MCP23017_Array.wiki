@@ -18,4 +18,4 @@ As result, the following bitset structure with `n` = number of 23017 chips in th
 ```
 uint16_t [n] = {0bxxxxxxxxxxxxxxxx, 0bxxxxxxxxxxxxxxxx, ... , 0bxxxxxxxxxxxxxxxx}
 ```
-Unfortunately, due to binary notation, pin boolean value are ordered from right to left for each chip's 16 bits values. This is not realy intuitive and some tools to manipulate a bitset are available to [set](https://github.com/API-rep/MCP23017_Array/wiki/truebitSet), clear[clear](https://github.com/API-rep/MCP23017_Array/wiki/truebitClear) or read[read](https://github.com/API-rep/MCP23017_Array/wiki/truebitRead) a bit attached to a pin.
+Unfortunately, due to binary notation, pin boolean value are ordered from right to left for each chip's 16 bits values. This is not realy intuitive and some tools to manipulate a bitset are available to [set](https://github.com/API-rep/MCP23017_Array/wiki/truebitSet), [clear](https://github.com/API-rep/MCP23017_Array/wiki/truebitClear) or [read](https://github.com/API-rep/MCP23017_Array/wiki/truebitRead) a bit attached to a pin.
