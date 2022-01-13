@@ -28,7 +28,7 @@
 * [readInterrupt()](https://github.com/API-rep/MCP23017_Array/wiki/readInterrupt)
 
 ### Utilities
-[About Bitset Format](https://github.com/API-rep/MCP23017_Array/wiki/About Bitset Format)
+[About Bitset Format](https://github.com/API-rep/MCP23017_Array/wiki/About-Bitset-Format)
 *  [truebitSet(bitset[], pin)](https://github.com/API-rep/MCP23017_Array/wiki/truebitSet)
 *  [truebitClear(bitset[], pin)](https://github.com/API-rep/MCP23017_Array/wiki/truebitClear)
 *  [truebitRead(bitset[], pin)](https://github.com/API-rep/MCP23017_Array/wiki/truebitRead)
