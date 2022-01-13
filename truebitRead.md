@@ -11,4 +11,4 @@ Read a bit attached to a pin into a [bitset](https://github.com/API-rep/MCP23017
 `pin`: the pin attached to the bit to read.
 
 ## Returns
-A TRUE or FALSE bool value.
+A 0 or 1 bool value.
