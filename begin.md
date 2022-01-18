@@ -59,7 +59,7 @@ void setup() {
 
 void loop() {
     // blink each LEDs of the two array sequencially
-  for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
+  for (int pin = 0; pin < (chipInArray*16); pin++)
   {
     I2C_One_Array.pinMode(pin, OUTPUT);
     I2C_Two_Array.pinMode(pin, OUTPUT);
