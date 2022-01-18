@@ -28,7 +28,7 @@ void setup() {
 
 void loop() {
     // read each pins sequencialy and print out their value on serial monitor
-  for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
+  for (int pin = 0; pin < (chipInArray*16); pin++)
   {
     int value = My_Array.digitalRead(pin);
     Serial.print("Pin "); Serial.print(pin); Serial.print(" is ");
