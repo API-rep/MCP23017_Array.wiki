@@ -40,7 +40,7 @@ void setup() {
 
 void loop() {
     // blink LEDs 4 by 4
-  for (uint8_t count = 0; count< 4; count++)
+  for (int count = 0; count< 4; count++)
   {
     My_Array.digitalWrite(LOW);                // clear all output pins
     My_Array.writeArray(pinSet[count], HIGH);  // set pins HIGH from data array[]
