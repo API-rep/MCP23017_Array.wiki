@@ -30,7 +30,7 @@ void setup() {
 
 void loop() {
     // blink each LEDs sequencially
-  for (uint8_t pin = 0; pin < (chipInArray*16); pin++)
+  for (int pin = 0; pin < (chipInArray*16); pin++)
   {
     My_Array.pinMode(pin, OUTPUT);
     delay(50);
