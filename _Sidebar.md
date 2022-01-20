@@ -32,4 +32,3 @@
 *  [truebitSet(bitset[], pin)](https://github.com/API-rep/MCP23017_Array/wiki/truebitSet)
 *  [truebitClear(bitset[], pin)](https://github.com/API-rep/MCP23017_Array/wiki/truebitClear)
 *  [truebitRead(bitset[], pin)](https://github.com/API-rep/MCP23017_Array/wiki/truebitRead)
-*  [truebitFormat(bitset[])](https://github.com/API-rep/MCP23017_Array/wiki/truebitFormat)
